@@ -18,6 +18,19 @@ In order to start the GUI for your application, you will need to first create a 
 var window = newWindow()
 ```
 You can also optionally include a string parameter in the creation of a new window, this string will become the title of the window.
-The next step after creating a window will be to add a single component or a container which can hold multiple components, which can be done using the [add](link here) method
+The next step after creating a window will be to add a single component or a container which can hold multiple components, which can be done using the following method:
+```nim
+window.add(control: Control)
+```
+Once you've completed your window, you will need it to be visible for you to actually see what you've made. This can be done by calling:
+```nim
+window.show()
+```
 
-## 
+## Call the Main App Loop
+So now you've completed your app, but how does it run? In order to run a NiGui application, you must call this function to put everything you've made thus far into action:
+```nim
+app.run()
+```
+
+Congratulations! You've made a functioning NiGui application!
