@@ -1,4 +1,3 @@
-# Basic NiGui App Structure
 All basic NiGui applications should follow these steps
 
 ## Importing the NiGui Library
