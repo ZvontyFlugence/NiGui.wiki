@@ -1,4 +1,3 @@
-# Getting Started with NiGui
 Here you can find anything you need to know about getting started with and running NiGui applications
 
 ## Installing NiGui
