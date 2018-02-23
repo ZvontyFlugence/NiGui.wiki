@@ -1,6 +1,6 @@
 Here we will learn about the NiGui Window Type. The Window type allows NiGui to display a window to on the screen and to hold all of your applications controls and containers.
 
-## Window Type
+## Windows
 Here are all of the properties of the Window Type: <br />
 ```nim
 Window* = ref object of RootObj
