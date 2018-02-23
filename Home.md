@@ -1,4 +1,4 @@
-# Welcome to the NiGui wiki!
+# Welcome to the NiGui Wiki!
 
 ## What is NiGui?
 NiGui is a cross-platform, desktop GUI toolkit written in [Nim](https://nim-lang.org). NiGui provides an easy way to develop applications in Nim.
